@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T05:35:38.216Z",
+ "updatedAt": "2026-11-30T05:36:07.128Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -18,17 +18,12 @@
    "failDays": 0
   },
   "innovarbo": {
-   "ok": false,
-   "actus": 0,
+   "ok": true,
+   "actus": 1,
    "agenda": 0,
-   "errors": [
-    "actus : aucun contenu trouvé (la page a peut-être changé)"
-   ],
+   "errors": [],
    "count": 1,
-   "problem": "ses actus n'ont pas pu être lues : la page ne contient plus de contenus lisibles (sa mise en page a peut-être changé)",
-   "failDays": 1,
-   "lastFailDay": "2026-11-27",
-   "failingSince": "2026-11-27"
+   "failDays": 0
   },
   "unesco": {
    "ok": true,
@@ -67,7 +62,7 @@
    "actus": 4,
    "agenda": 38,
    "errors": [],
-   "count": 18,
+   "count": 17,
    "failDays": 0
   },
   "polead": {
@@ -940,19 +935,6 @@
    "summary": "La Commission européenne organise le 2 juin prochain une conférence en ligne dédiée à la restitution des résultats de l’étude “Assessment of future connectivity needs and solutions for precision…",
    "id": "tic-ag-conference-europeenne-autour-de-la-connectivite-pour-lagriculture-de-p",
    "source": "agrotic",
-   "firstSeen": "2026-10-31T08:54:49.141Z",
-   "seed": true
-  },
-  {
-   "kind": "agenda",
-   "title": "3è Webinaire du projet de recherche ANR-INNOGOUV",
-   "url": "https://vigne-vin.institut-agro.fr/fr/agenda#2026-05-27-3e-webinaire-du-projet-de-recherche-anr-innogouv",
-   "date": "2026-05-27",
-   "remote": true,
-   "summary": "Présentation des premiers résultats de l’enquête auprès des structures de second niveau du secteur coopératif viti-vinicole. · Ce webinaire permettre de dresser un portrait des différents modèles…",
-   "noImage": true,
-   "id": "pvv-ag-2026-05-27-3e-webinaire-du-projet-de-recherche-anr-innogouv",
-   "source": "polevv",
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true
   },
