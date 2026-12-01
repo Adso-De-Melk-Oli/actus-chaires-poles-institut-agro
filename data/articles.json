@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T05:36:07.128Z",
+ "updatedAt": "2026-12-01T05:36:24.601Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 17,
    "agenda": 7,
    "errors": [],
-   "count": 30,
+   "count": 31,
    "failDays": 0
   },
   "innovarbo": {
@@ -28,9 +28,9 @@
   "unesco": {
    "ok": true,
    "actus": 6,
-   "agenda": 3,
+   "agenda": 4,
    "errors": [],
-   "count": 14,
+   "count": 16,
    "failDays": 0
   },
   "eacc": {
@@ -139,6 +139,29 @@
   },
   {
    "kind": "agenda",
+   "title": "Webinaire - Justice alimentaire numérique : réguler les plateformes alimentaires au service de l’équité et du droit à l’alimentation",
+   "url": "https://www.chaireunesco-adm.com/Webinaire-Justice-alimentaire-numerique-reguler-les-plateformes-alimentaires-au",
+   "date": "2026-12-15",
+   "remote": true,
+   "summary": "Le réseau international de chercheur·euses sur les solidarités alimentaires, impulsé par la Chaire en partenariat avec le Food Equity Center, organise un quatrième webinaire mardi 15 décembre de…",
+   "id": "adm-ag-webinaire-justice-alimentaire-numerique-reguler-les-plateformes-alimen",
+   "source": "unesco",
+   "firstSeen": "2026-12-01T05:36:24.601Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Restitution du projet Obsoalim34",
+   "url": "https://www.chaireunesco-adm.com/Restitution-du-projet-Obsoalim34",
+   "date": "2026-12-14",
+   "summary": "Une rencontre autour des principaux enseignements et des futurs possibles du projet Obsoalim34.",
+   "id": "adm-ag-restitution-du-projet-obsoalim34",
+   "source": "unesco",
+   "firstSeen": "2026-12-01T05:36:24.601Z",
+   "image": "https://www.chaireunesco-adm.com/IMG/png/journees_de_restitution_obsoalim.png"
+  },
+  {
+   "kind": "agenda",
    "title": "IdéaVin, l’événement incontournable des étudiants monpelliérains vigne et vin.",
    "url": "https://vigne-vin.institut-agro.fr/fr/agenda#2026-12-10-ideavin-l-evenement-incontournable-des-etudiants-monpellier",
    "date": "2026-12-10",
@@ -200,6 +223,17 @@
    "source": "polevv",
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true
+  },
+  {
+   "kind": "actu",
+   "title": "Le Silowatch : un capteur connecté pour surveiller ses silos à distance !",
+   "url": "https://www.agrotic.org/les-actualites/le-silowatch-un-capteur-connecte-pour-surveiller-ses-silos-a-distance/",
+   "date": "2026-11-30T08:13:21.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/11/silowatch-1.png",
+   "summary": "Dans les exploitations agricoles, certaines innovations ne sortent pas nécessairement des bureaux d’études ou des laboratoires de recherche. Elles naissent parfois directement sur le terrain, à…",
+   "id": "tic-le-silowatch-un-capteur-connecte-pour-surveiller-ses-silos-a-distance",
+   "source": "agrotic",
+   "firstSeen": "2026-12-01T05:36:24.601Z"
   },
   {
    "kind": "agenda",
