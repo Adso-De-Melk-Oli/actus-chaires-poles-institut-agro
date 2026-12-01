@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T05:36:24.601Z",
+ "updatedAt": "2026-12-01T23:15:07.035Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -11,10 +11,10 @@
   },
   "agrotic": {
    "ok": true,
-   "actus": 17,
-   "agenda": 7,
+   "actus": 15,
+   "agenda": 9,
    "errors": [],
-   "count": 31,
+   "count": 35,
    "failDays": 0
   },
   "innovarbo": {
@@ -27,10 +27,10 @@
   },
   "unesco": {
    "ok": true,
-   "actus": 6,
+   "actus": 7,
    "agenda": 4,
    "errors": [],
-   "count": 16,
+   "count": 17,
    "failDays": 0
   },
   "eacc": {
@@ -127,6 +127,17 @@
   },
   {
    "kind": "agenda",
+   "title": "AgriDébat : Les IA, bras droit des agriculteurs",
+   "url": "https://www.agrotic.org/evenements/agridebat-les-ia-bras-droit-des-agriculteurs/",
+   "date": "2027-01-07",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/AgriDees.png",
+   "summary": "Rue d’Athènes, Paris Un évènement dédié à la sortie de la dernière note de think tank d’Agridées « Les IA, bras droit des agriculteurs […]",
+   "id": "tic-ag-agridebat-les-ia-bras-droit-des-agriculteurs",
+   "source": "agrotic",
+   "firstSeen": "2026-12-01T23:15:07.035Z"
+  },
+  {
+   "kind": "agenda",
    "title": "Séminaire IA Générative en agriculture : de l’objet de curiosité à la réponse à un besoin concret. 1ers retours d’expériences",
    "url": "https://www.agrotic.org/evenements/seminaire-ia-generative-en-agriculture-de-lobjet-de-curiosite-a-la-reponse-a-un-besoin-concret-1ers-retours-dexperiences-2/",
    "date": "2026-12-15",
@@ -151,6 +162,18 @@
   },
   {
    "kind": "agenda",
+   "title": "Webinaire Archipell : SMART GREEN WATER, des ressources et outils pour accompagner la transition numérique de l’irrigation",
+   "url": "https://www.agrotic.org/evenements/webinaire-archipell-smart-green-water-des-ressources-et-outils-pour-accompagner-la-transition-numerique-de-lirrigation/",
+   "date": "2026-12-15",
+   "remote": true,
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/03/VF-couleur-H-baseline.png",
+   "summary": "Face aux effets du changement climatique et à la raréfaction de la ressource en eau, la gestion de l’irrigation constitue un enjeu majeur pour […]",
+   "id": "tic-ag-webinaire-archipell-smart-green-water-des-ressources-et-outils-pour-ac",
+   "source": "agrotic",
+   "firstSeen": "2026-12-01T23:15:07.035Z"
+  },
+  {
+   "kind": "agenda",
    "title": "Restitution du projet Obsoalim34",
    "url": "https://www.chaireunesco-adm.com/Restitution-du-projet-Obsoalim34",
    "date": "2026-12-14",
@@ -172,6 +195,18 @@
    "source": "polevv",
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Webinaire Archipell : Découvrez le livre blanc de référence sur l’IA générative en agriculture",
+   "url": "https://www.agrotic.org/evenements/webinaire-archipell-decouvrez-le-livre-blanc-de-reference-sur-lia-generative-en-agriculture/",
+   "date": "2026-12-10",
+   "remote": true,
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/03/VF-couleur-H-baseline.png",
+   "summary": "L’intelligence artificielle générative connaît un développement rapide dans le secteur agricole. Qu’il s’agisse d’assistance à la rédaction, de valorisation de bases de connaissances, d’aide […]",
+   "id": "tic-ag-webinaire-archipell-decouvrez-le-livre-blanc-de-reference-sur-lia-gene",
+   "source": "agrotic",
+   "firstSeen": "2026-12-01T23:15:07.035Z"
   },
   {
    "kind": "agenda",
@@ -223,6 +258,29 @@
    "source": "polevv",
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Webinaire Vegepolys Valley : les solutions numériques pour optimiser ses intrants sous serre",
+   "url": "https://www.agrotic.org/evenements/webinaire-optimiser-ses-intrants-sous-serre/",
+   "date": "2026-12-07",
+   "remote": true,
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/2026-12-sem-them-01.jpg",
+   "summary": "Dans un contexte économique où les productions sous serre françaises sont de plus en plus concurrencées (tomates marocaines, légumes espagnols et Italiens, horticulture et […]",
+   "id": "tic-ag-webinaire-optimiser-ses-intrants-sous-serre",
+   "source": "agrotic",
+   "firstSeen": "2026-12-01T23:15:07.035Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Nourrir les dynamiques collectives autour des solidarités alimentaires",
+   "url": "https://www.chaireunesco-adm.com/Nourrir-les-dynamiques-collectives-autour-des-solidarites-alimentaires-2886",
+   "image": "https://www.chaireunesco-adm.com/local/cache-vignettes/L400xH300/img_20261119_094134-2-d93a4.jpg",
+   "summary": "Dans l’édito de notre dernière newsletter, Damien Conaré revient sur nos 3e Rencontres sciences-société pour des solidarités alimentaires. Un événement guidé par le fil rouge \" des émotions à…",
+   "id": "adm-nourrir-les-dynamiques-collectives-autour-des-solidarites-alimentaires",
+   "source": "unesco",
+   "firstSeen": "2026-12-01T23:15:07.035Z",
+   "date": "2026-12-01T23:15:07.035Z"
   },
   {
    "kind": "actu",
