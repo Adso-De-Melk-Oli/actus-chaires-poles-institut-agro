@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:36:15.159Z",
+ "updatedAt": "2026-12-03T03:55:52.271Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 15,
    "agenda": 9,
    "errors": [],
-   "count": 35,
+   "count": 34,
    "failDays": 0
   },
   "innovarbo": {
@@ -1017,18 +1017,6 @@
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true,
    "noImage": true
-  },
-  {
-   "kind": "agenda",
-   "title": "Conférence européenne autour de la connectivité pour l’agriculture de précision",
-   "url": "https://www.agrotic.org/evenements/conference-europeenne-autour-de-la-connectivite-pour-lagriculture-de-precision/",
-   "date": "2026-06-02",
-   "image": "https://www.agrotic.org/wp-content/uploads/2026/05/Capture-decran-2026-05-26-093150.png",
-   "summary": "La Commission européenne organise le 2 juin prochain une conférence en ligne dédiée à la restitution des résultats de l’étude “Assessment of future connectivity needs and solutions for precision…",
-   "id": "tic-ag-conference-europeenne-autour-de-la-connectivite-pour-lagriculture-de-p",
-   "source": "agrotic",
-   "firstSeen": "2026-10-31T08:54:49.141Z",
-   "seed": true
   },
   {
    "kind": "actu",
