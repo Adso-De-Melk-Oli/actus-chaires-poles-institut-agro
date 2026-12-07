@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:18:42.357Z",
+ "updatedAt": "2026-12-07T05:35:51.995Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 15,
    "agenda": 9,
    "errors": [],
-   "count": 34,
+   "count": 35,
    "failDays": 0
   },
   "innovarbo": {
@@ -270,6 +270,17 @@
    "id": "tic-ag-webinaire-optimiser-ses-intrants-sous-serre",
    "source": "agrotic",
    "firstSeen": "2026-12-01T23:15:07.035Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Nouvelle enquête de la Chaire AgroTIC sur l’usage du smartphone en agriculture !",
+   "url": "https://www.agrotic.org/les-actualites/nouvelle-enquete-de-la-chaire-agrotic-sur-lusage-du-smartphone-en-agriculture/",
+   "date": "2026-12-04T14:25:54.000Z",
+   "summary": "Neuf ans après les premiers travaux de l’Observatoire sur le sujet, nous partons de nouveau à la rencontre des acteurs pour mesurer la place du smartphone dans les pratiques agricoles.",
+   "id": "tic-nouvelle-enquete-de-la-chaire-agrotic-sur-lusage-du-smartphone-en-agri",
+   "source": "agrotic",
+   "firstSeen": "2026-12-07T05:35:51.995Z",
+   "noImage": true
   },
   {
    "kind": "actu",
