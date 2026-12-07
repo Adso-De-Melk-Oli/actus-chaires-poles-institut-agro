@@ -1,8 +1,8 @@
 {
- "digestFor": "2026-12-04",
- "sentAt": "2026-12-04T06:00:03.421Z",
- "subject": "Pôles & Chaires · vendredi 4 décembre · 1 événement aujourd'hui",
- "windowTo": "2026-12-04T06:00:00.000Z",
+ "digestFor": "2026-12-07",
+ "sentAt": "2026-12-07T06:00:01.420Z",
+ "subject": "Pôles & Chaires · lundi 7 décembre · 2 événements aujourd'hui, 1 actu",
+ "windowTo": "2026-12-07T06:00:00.000Z",
  "alerts": {
   "unesco": {
    "since": "2026-11-03",
