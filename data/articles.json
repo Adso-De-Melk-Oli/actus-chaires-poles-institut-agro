@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T05:35:51.995Z",
+ "updatedAt": "2026-12-08T05:35:50.470Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 15,
    "agenda": 9,
    "errors": [],
-   "count": 35,
+   "count": 36,
    "failDays": 0
   },
   "innovarbo": {
@@ -70,7 +70,7 @@
    "actus": 2,
    "agenda": 0,
    "errors": [],
-   "count": 2,
+   "count": 3,
    "failDays": 0
   }
  },
@@ -246,6 +246,17 @@
    "noImage": true
   },
   {
+   "kind": "actu",
+   "title": "Le registre phytosanitaire numérique : quelles modalités?",
+   "url": "https://www.agrotic.org/les-actualites/le-registre-phytosanitaire-numerique-quelles-modalites/",
+   "date": "2026-12-07T09:50:18.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/24259_132_RZ.jpg.webp",
+   "summary": "Image : Xavier Remongin/agriculture.gouv.fr Au 01 janvier 2027, le registre phytosanitaire numérique devient obligatoire pour toutes les exploitations agricoles. Les modalités de ce registre sont…",
+   "id": "tic-le-registre-phytosanitaire-numerique-quelles-modalites",
+   "source": "agrotic",
+   "firstSeen": "2026-12-08T05:35:50.470Z"
+  },
+  {
    "kind": "agenda",
    "title": "Colloque international Vinid’OCC",
    "url": "https://vigne-vin.institut-agro.fr/fr/agenda#2026-12-07-colloque-international-vinid-occ",
@@ -270,6 +281,17 @@
    "id": "tic-ag-webinaire-optimiser-ses-intrants-sous-serre",
    "source": "agrotic",
    "firstSeen": "2026-12-01T23:15:07.035Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Webinaire Comportements alimentaires : de la compréhension à l'action",
+   "url": "https://alimentation-durable.institut-agro.fr/fr/toutes-les-actualites/webinaire-comportements-alimentaires-de-la-comprehension-laction",
+   "date": "2026-12-07",
+   "image": "https://alimentation-durable.institut-agro.fr/sites/alimentation-durable.institut-agro.fr/files/images/actualites/CANVA%202%20Food%20Brain.jpg",
+   "summary": "19 janvier 2027 13h-14h",
+   "id": "pad-webinaire-comportements-alimentaires-de-la-comprehension-laction",
+   "source": "polead",
+   "firstSeen": "2026-12-08T05:35:50.470Z"
   },
   {
    "kind": "actu",
