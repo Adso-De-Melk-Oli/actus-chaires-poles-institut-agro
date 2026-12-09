@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T05:35:50.470Z",
+ "updatedAt": "2026-12-09T05:35:51.125Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 15,
    "agenda": 9,
    "errors": [],
-   "count": 36,
+   "count": 45,
    "failDays": 0
   },
   "innovarbo": {
@@ -28,7 +28,7 @@
   "unesco": {
    "ok": true,
    "actus": 7,
-   "agenda": 4,
+   "agenda": 3,
    "errors": [],
    "count": 17,
    "failDays": 0
@@ -54,7 +54,7 @@
    "actus": 9,
    "agenda": 1,
    "errors": [],
-   "count": 10,
+   "count": 9,
    "failDays": 0
   },
   "polevv": {
@@ -181,7 +181,7 @@
    "id": "adm-ag-restitution-du-projet-obsoalim34",
    "source": "unesco",
    "firstSeen": "2026-12-01T05:36:24.601Z",
-   "image": "https://www.chaireunesco-adm.com/IMG/png/journees_de_restitution_obsoalim.png"
+   "image": "https://www.chaireunesco-adm.com/local/cache-vignettes/L300xH300/obsoalim_carre_site_web_1_-3-455b2.png"
   },
   {
    "kind": "agenda",
@@ -222,6 +222,105 @@
    "seed": true
   },
   {
+   "kind": "actu",
+   "title": "L’adoption des technologies numériques en viticulture : tester avant de s’engager",
+   "url": "https://www.agrotic.org/les-actualites/ladoption-des-technologies-numeriques-en-viticulture-tester-avant-de-sengager/",
+   "date": "2026-12-08T12:44:02.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/Image6.png",
+   "summary": "Lors du salon Vinitech-Sifel, qui se tenait au parc des expositions à Bordeaux du 1er au 3 décembre 2026, la conférence « L’adoption des technologies numériques en viticulture : tester avant de…",
+   "id": "tic-ladoption-des-technologies-numeriques-en-viticulture-tester-avant-de-s",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Quand la robotique agricole passe à l’épreuve du terrain",
+   "url": "https://www.agrotic.org/les-actualites/quand-la-robotique-agricole-passe-a-lepreuve-du-terrain/",
+   "date": "2026-12-08T11:17:45.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/IMG_0638-scaled.jpg",
+   "summary": "Lors du salon VINITECH-SIFEL (Bordeaux, 1er au 3 décembre 2026), la table ronde « Quand la robotique agricole passe à l’épreuve du terrain » a croisé différents regards sur l’adoption et…",
+   "id": "tic-quand-la-robotique-agricole-passe-a-lepreuve-du-terrain",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Discussions scientifiques autour de la proxidétection viticole et la fusion de capteurs",
+   "url": "https://www.agrotic.org/les-actualites/discussions-scientifiques-autour-de-la-proxidetection-viticole-et-la-fusion-de-capteurs/",
+   "date": "2026-12-08T11:13:44.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/Image4.png",
+   "summary": "Le mercredi 2 décembre 2026, à l’occasion du salon Vinitech au Parc des Expositions à Bordeaux, Florian Rançon, Enseignant-chercheur à Bordeaux Sciences Agro et rattaché au laboratoire IMS à Bordeaux…",
+   "id": "tic-discussions-scientifiques-autour-de-la-proxidetection-viticole-et-la-f",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
+   "kind": "actu",
+   "title": "WinePilot, piloter sa décarbonation",
+   "url": "https://www.agrotic.org/les-actualites/winepilot-piloter-sa-decarbonation/",
+   "date": "2026-12-08T11:04:08.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/IMG_0640-scaled.jpg",
+   "summary": "Dans le cadre du salon Vinitech du 1/12 au 3/12 2026 à Bordeaux, une conférence était proposée sur l’utilisation de la solution WinePilot pour piloter sa décarbonation. Philippe GRZESIAK Manager of…",
+   "id": "tic-winepilot-piloter-sa-decarbonation",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Numérisation viticole et arboricole en Nouvelle-Aquitaine : diagnostic et leviers de progression",
+   "url": "https://www.agrotic.org/les-actualites/numerisation-viticole-et-arboricole-en-nouvelle-aquitaine-diagnostic-et-leviers-de-progression/",
+   "date": "2026-12-08T10:55:01.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/Image2.jpg",
+   "summary": "Lors du salon Vinitech, qui s’est tenu du 1er au 3 décembre à Bordeaux, la conférence « Numérisation des entreprises viticoles et arboricoles en Nouvelle-Aquitaine : diagnostic et leviers de…",
+   "id": "tic-numerisation-viticole-et-arboricole-en-nouvelle-aquitaine-diagnostic-e",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Quand les outils numériques vous aident à régler votre pulvérisateur",
+   "url": "https://www.agrotic.org/les-actualites/quand-les-outils-numeriques-vous-aident-a-regler-votre-pulverisateur/",
+   "date": "2026-12-08T10:44:20.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/IMG_0640-scaled.jpg",
+   "summary": "Dans le cadre du salon professionnel Vinitech-Sifel 2026, organisé du 1er au 3 décembre au Parc des Expositions de Bordeaux, une conférence intitulée « When digital tools come to your aid and help…",
+   "id": "tic-quand-les-outils-numeriques-vous-aident-a-regler-votre-pulverisateur",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Agroéquipement / De la maîtrise des coûts à l’utilisation des drones : les multiples facettes du site MATEVI",
+   "url": "https://www.agrotic.org/les-actualites/agroequipement-de-la-maitrise-des-couts-a-lutilisation-des-drones-les-multiples-facettes-du-site-matevi/",
+   "date": "2026-12-08T10:35:42.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/IMG_0636-scaled.jpg",
+   "summary": "Le 2 décembre 2026, le Vinopôle Bordeaux Aquitaine, la Chambre d’Agriculture de la Gironde et la MSA sont intervenus lors d’une conférence sur les drones et leurs efficacités au salon Vinitech-Sifel.…",
+   "id": "tic-agroequipement-de-la-maitrise-des-couts-a-lutilisation-des-drones-les-",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
+   "kind": "actu",
+   "title": "[ Webinaire Agroboscope ] appel à candidatures tests de robots en exploitations agricoles",
+   "url": "https://www.agrotic.org/les-actualites/webinaire-agroboscope-appel-a-candidatures-tests-de-robots-en-exploitations-agricoles/",
+   "date": "2026-12-08T09:31:08.000Z",
+   "summary": "Le projet Agroboscope lance un dispositif inédit : un appel à candidatures ouvert à toutes les filières, partout en France, pour permettre à des exploitations de tester un robot en conditions…",
+   "id": "tic-webinaire-agroboscope-appel-a-candidatures-tests-de-robots-en-exploita",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z",
+   "noImage": true
+  },
+  {
+   "kind": "actu",
+   "title": "Données météo et numérique agricole : la Chaire AgroTIC publie son dossier",
+   "url": "https://www.agrotic.org/les-actualites/donnees-meteo-et-numerique-agricole-la-chaire-agrotic-publie-son-dossier/",
+   "date": "2026-12-08T09:21:24.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/meteo-1.png",
+   "summary": "Résolution, fiabilité, lisibilité de l’offre, IA : quelles données météo pour l’agriculture de demain ? Les données météorologiques sont au cœur de nombreux outils numériques agricoles. Pourtant, les…",
+   "id": "tic-donnees-meteo-et-numerique-agricole-la-chaire-agrotic-publie-son-dossi",
+   "source": "agrotic",
+   "firstSeen": "2026-12-09T05:35:51.125Z"
+  },
+  {
    "kind": "agenda",
    "title": "Webinaire - Lutte contre la précarité alimentaire et santé",
    "url": "https://www.chaireunesco-adm.com/Webinaire-Lutte-contre-la-precarite-alimentaire-et-sante-2856",
@@ -247,7 +346,7 @@
   },
   {
    "kind": "actu",
-   "title": "Le registre phytosanitaire numérique : quelles modalités?",
+   "title": "Le registre phytosanitaire numérique : quelles modalités ?",
    "url": "https://www.agrotic.org/les-actualites/le-registre-phytosanitaire-numerique-quelles-modalites/",
    "date": "2026-12-07T09:50:18.000Z",
    "image": "https://www.agrotic.org/wp-content/uploads/2026/12/24259_132_RZ.jpg.webp",
@@ -1290,18 +1389,6 @@
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true,
    "image": "https://chaire-eacc.fr/wp-content/uploads/sites/9/2026/01/raidwine.jpg"
-  },
-  {
-   "kind": "actu",
-   "title": "Prix doctoral",
-   "url": "https://www.chaire-vigne-et-vin.fr/reemploi-des-bouteilles-en-verre-2-2/",
-   "date": "2025-12-08T16:03:15.000Z",
-   "summary": "La chaire d’entreprises vigne et vin offre un prix d’un montant de 2 000 euros pour récompenser une thèse soutenue en 2024 ou en 2025, de grande qualité scientifique, et s’inscrivant dans l’un des…",
-   "id": "cvv-reemploi-des-bouteilles-en-verre-2-2",
-   "source": "vignevin",
-   "firstSeen": "2026-10-31T08:54:49.141Z",
-   "seed": true,
-   "noImage": true
   },
   {
    "kind": "actu",
