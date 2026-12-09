@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T05:35:51.125Z",
+ "updatedAt": "2026-12-09T23:43:43.663Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -54,7 +54,7 @@
    "actus": 9,
    "agenda": 1,
    "errors": [],
-   "count": 9,
+   "count": 10,
    "failDays": 0
   },
   "polevv": {
@@ -207,6 +207,17 @@
    "id": "tic-ag-webinaire-archipell-decouvrez-le-livre-blanc-de-reference-sur-lia-gene",
    "source": "agrotic",
    "firstSeen": "2026-12-01T23:15:07.035Z"
+  },
+  {
+   "kind": "actu",
+   "title": "A vos agendas : 11 mars 2027",
+   "url": "https://www.chaire-vigne-et-vin.fr/a-vos-agendas-11-mars-2027/",
+   "date": "2026-12-09T20:47:10.000Z",
+   "image": "https://www.chaire-vigne-et-vin.fr/wp-content/uploads/sites/16/2026/12/Save-the-Date_JSVV_2027_reduit.jpg",
+   "summary": "Le numérique et la modélisation : avancées scientifiques et perspectives pour la filière vitivinicole 11 mars 2027 Organisée par L’Institut Agro Montpellier, INRAE, l’Université de Montpellier, et la…",
+   "id": "cvv-a-vos-agendas-11-mars-2027",
+   "source": "vignevin",
+   "firstSeen": "2026-12-09T23:43:43.663Z"
   },
   {
    "kind": "agenda",
