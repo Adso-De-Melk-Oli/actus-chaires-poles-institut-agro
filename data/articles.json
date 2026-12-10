@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T05:59:48.433Z",
+ "updatedAt": "2026-12-10T23:38:13.570Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -75,6 +75,18 @@
   }
  },
  "articles": [
+  {
+   "kind": "agenda",
+   "title": "La Chaire EACC partenaire des Carrefours de l’Innovation INRAE",
+   "url": "https://chaire-eacc.fr/la-chaire-eacc-partenaire-des-carrefours-de-linnovation-inrae/",
+   "date": "2027-06-11",
+   "image": "https://chaire-eacc.fr/wp-content/uploads/sites/9/2026/04/flyer_CarrefourInnivationINRAE.png",
+   "summary": "« L’eau, ses usages sa gestion » Une journée pour faire le point sur la gestion de l’eau et ses usages, en croisant approches techniques, sociales, économiques et politiques, analyses scientifiques…",
+   "id": "eau-ag-la-chaire-eacc-partenaire-des-carrefours-de-linnovation-inrae",
+   "source": "eacc",
+   "firstSeen": "2026-10-31T08:54:49.141Z",
+   "seed": true
+  },
   {
    "kind": "agenda",
    "title": "Webinaire Archipell – une mine d’informations pour l’agriculture de précision : les résultats du projet AgrOOp",
@@ -1136,18 +1148,6 @@
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true,
    "image": "https://chaire-eacc.fr/wp-content/uploads/sites/9/2026/06/atelier-1.jpg"
-  },
-  {
-   "kind": "agenda",
-   "title": "La Chaire EACC partenaire des Carrefours de l’Innovation INRAE",
-   "url": "https://chaire-eacc.fr/la-chaire-eacc-partenaire-des-carrefours-de-linnovation-inrae/",
-   "date": "2026-06-11",
-   "image": "https://chaire-eacc.fr/wp-content/uploads/sites/9/2026/04/flyer_CarrefourInnivationINRAE.png",
-   "summary": "« L’eau, ses usages sa gestion » Une journée pour faire le point sur la gestion de l’eau et ses usages, en croisant approches techniques, sociales, économiques et politiques, analyses scientifiques…",
-   "id": "eau-ag-la-chaire-eacc-partenaire-des-carrefours-de-linnovation-inrae",
-   "source": "eacc",
-   "firstSeen": "2026-10-31T08:54:49.141Z",
-   "seed": true
   },
   {
    "kind": "actu",
