@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T02:04:09.671Z",
+ "updatedAt": "2026-12-11T20:59:18.178Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 15,
    "agenda": 9,
    "errors": [],
-   "count": 45,
+   "count": 46,
    "failDays": 0
   },
   "innovarbo": {
@@ -194,6 +194,17 @@
    "source": "unesco",
    "firstSeen": "2026-12-01T05:36:24.601Z",
    "image": "https://www.chaireunesco-adm.com/local/cache-vignettes/L300xH300/obsoalim_carre_site_web_1_-3-455b2.png"
+  },
+  {
+   "kind": "actu",
+   "title": "Article scientifique : Un capteur acoustique Low-Cost pour évaluer la maturité des fruits sur l’arbre",
+   "url": "https://www.agrotic.org/uncategorized/article-scientifique-un-capteur-acoustique-low-cost-pour-evaluer-la-maturite-des-fruits-sur-larbre/",
+   "date": "2026-12-11T09:48:12.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/Image_capteur_accoustique.jpg",
+   "summary": "En agriculture, le son et le bruit sont des indicateurs précieux dans une multitude de situations : que ce soit au cœur de la parcelle pour évaluer l’état des cultures ou la […]",
+   "id": "tic-article-scientifique-un-capteur-acoustique-low-cost-pour-evaluer-la-ma",
+   "source": "agrotic",
+   "firstSeen": "2026-12-11T20:59:18.178Z"
   },
   {
    "kind": "agenda",
