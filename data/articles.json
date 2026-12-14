@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T08:34:19.708Z",
+ "updatedAt": "2026-12-14T05:35:42.259Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -28,7 +28,7 @@
   "unesco": {
    "ok": true,
    "actus": 7,
-   "agenda": 3,
+   "agenda": 2,
    "errors": [],
    "count": 17,
    "failDays": 0
@@ -170,7 +170,8 @@
    "id": "adm-ag-webinaire-justice-alimentaire-numerique-reguler-les-plateformes-alimen",
    "source": "unesco",
    "firstSeen": "2026-12-01T05:36:24.601Z",
-   "noImage": true
+   "noImage": true,
+   "image": "https://www.chaireunesco-adm.com/local/cache-vignettes/L212xH300/webinaire_nevin_cohen_version_fr-8ed96.png"
   },
   {
    "kind": "agenda",
