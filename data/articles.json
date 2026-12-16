@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T01:24:42.509Z",
+ "updatedAt": "2026-12-16T01:37:56.791Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -10,31 +10,20 @@
    "failDays": 0
   },
   "agrotic": {
-   "ok": false,
-   "actus": 0,
-   "agenda": 0,
-   "errors": [
-    "actus : https://www.agrotic.org/wp-json/wp/v2/posts?categories=18&per_page=12&_embed=wp:featuredmedia injoignable (UND_ERR_CONNECT_TIMEOUT)",
-    "agenda : https://www.agrotic.org/wp-json/wp/v2/posts?categories=8&per_page=12&_embed=wp:featuredmedia injoignable (UND_ERR_CONNECT_TIMEOUT)"
-   ],
+   "ok": true,
+   "actus": 15,
+   "agenda": 9,
+   "errors": [],
    "count": 47,
-   "problem": "le site n'a pas répondu à temps",
-   "failDays": 1,
-   "lastFailDay": "2026-12-16",
-   "failingSince": "2026-12-16"
+   "failDays": 0
   },
   "innovarbo": {
-   "ok": false,
-   "actus": 0,
+   "ok": true,
+   "actus": 1,
    "agenda": 0,
-   "errors": [
-    "actus : aucun contenu trouvé (la page a peut-être changé)"
-   ],
+   "errors": [],
    "count": 1,
-   "problem": "ses actus n'ont pas pu être lues : la page ne contient plus de contenus lisibles (sa mise en page a peut-être changé)",
-   "failDays": 1,
-   "lastFailDay": "2026-12-16",
-   "failingSince": "2026-12-16"
+   "failDays": 0
   },
   "unesco": {
    "ok": true,
@@ -53,17 +42,12 @@
    "failDays": 0
   },
   "masnum": {
-   "ok": false,
-   "actus": 0,
+   "ok": true,
+   "actus": 10,
    "agenda": 0,
-   "errors": [
-    "actus : https://lemasnumerique.agrotic.org/feed/ injoignable (UND_ERR_CONNECT_TIMEOUT)"
-   ],
+   "errors": [],
    "count": 10,
-   "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 1,
-   "lastFailDay": "2026-12-16",
-   "failingSince": "2026-12-16"
+   "failDays": 0
   },
   "vignevin": {
    "ok": true,
