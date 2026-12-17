@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:35:52.501Z",
+ "updatedAt": "2026-12-17T05:35:48.271Z",
  "sources": {
   "agrosys": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 15,
    "agenda": 9,
    "errors": [],
-   "count": 47,
+   "count": 48,
    "failDays": 0
   },
   "innovarbo": {
@@ -27,10 +27,10 @@
   },
   "unesco": {
    "ok": true,
-   "actus": 7,
+   "actus": 9,
    "agenda": 1,
    "errors": [],
-   "count": 17,
+   "count": 19,
    "failDays": 0
   },
   "eacc": {
@@ -147,6 +147,39 @@
    "id": "tic-ag-agridebat-les-ia-bras-droit-des-agriculteurs",
    "source": "agrotic",
    "firstSeen": "2026-12-01T23:15:07.035Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Appel à manifestation d’intérêt : pour l’accompagnement des ESMS de l’Hérault sur les enjeux alimentaires",
+   "url": "https://www.chaireunesco-adm.com/Appel-a-manifestation-d-interet-pour-l-accompagnement-des-ESMS-de-l-Herault-sur",
+   "image": "https://www.chaireunesco-adm.com/local/cache-vignettes/L400xH500/ami_visuel-84b8c.png",
+   "summary": "Vous êtes un établissement social ou médico-social (ESMS) et souhaitez travailler sur les questions alimentaires au sein de votre structure en 2027 ? La Chaire Unesco Alimentations du monde et les…",
+   "id": "adm-appel-a-manifestation-d-interet-pour-l-accompagnement-des-esms-de-l-he",
+   "source": "unesco",
+   "firstSeen": "2026-12-17T05:35:48.271Z",
+   "date": "2026-12-17T05:35:48.271Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Participez à notre 16e colloque sur le thème de la cuisine !",
+   "url": "https://www.chaireunesco-adm.com/Participez-a-notre-16e-colloque",
+   "summary": "Pour notre 16e colloque annuel, nous abordons le thème de la cuisine dans ses dimensions du travail quotidien et des solidarités. Rendez-vous vendredi 5 février 2027 à l’Institut Agro Montpellier.",
+   "id": "adm-participez-a-notre-16e-colloque",
+   "source": "unesco",
+   "firstSeen": "2026-12-17T05:35:48.271Z",
+   "date": "2026-12-17T05:35:48.271Z",
+   "noImage": true
+  },
+  {
+   "kind": "actu",
+   "title": "AgrifoodTEF : un réseau européen pour tester les innovations IA et robotiques en agriculture",
+   "url": "https://www.agrotic.org/les-actualites/agrifoodtef-un-reseau-europeen-pour-tester-les-innovations-ia-et-robotiques-en-agriculture/",
+   "date": "2026-12-16T09:43:24.000Z",
+   "image": "https://www.agrotic.org/wp-content/uploads/2026/12/Agrifoodtef.png",
+   "summary": "Comment passer d’un prototype technologique à une solution fiable, éprouvée et prête à être commercialisée ? Le projet européen AgrifoodTEF accompagne les entreprises de l’AgTech dans le…",
+   "id": "tic-agrifoodtef-un-reseau-europeen-pour-tester-les-innovations-ia-et-robot",
+   "source": "agrotic",
+   "firstSeen": "2026-12-17T05:35:48.271Z"
   },
   {
    "kind": "agenda",
