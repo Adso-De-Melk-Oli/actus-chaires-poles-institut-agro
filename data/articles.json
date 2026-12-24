@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:36:00.301Z",
+ "updatedAt": "2026-12-24T05:35:53.904Z",
  "sources": {
   "agrosys": {
    "ok": false,
@@ -10,8 +10,8 @@
    ],
    "count": 10,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 2,
-   "lastFailDay": "2026-12-23",
+   "failDays": 3,
+   "lastFailDay": "2026-12-24",
    "failingSince": "2026-12-22"
   },
   "agrotic": {
@@ -40,8 +40,8 @@
    ],
    "count": 19,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 2,
-   "lastFailDay": "2026-12-23",
+   "failDays": 3,
+   "lastFailDay": "2026-12-24",
    "failingSince": "2026-12-22"
   },
   "eacc": {
@@ -53,8 +53,8 @@
    ],
    "count": 7,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 2,
-   "lastFailDay": "2026-12-23",
+   "failDays": 3,
+   "lastFailDay": "2026-12-24",
    "failingSince": "2026-12-22"
   },
   "masnum": {
@@ -74,8 +74,8 @@
    ],
    "count": 11,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 2,
-   "lastFailDay": "2026-12-23",
+   "failDays": 3,
+   "lastFailDay": "2026-12-24",
    "failingSince": "2026-12-22"
   },
   "polevv": {
