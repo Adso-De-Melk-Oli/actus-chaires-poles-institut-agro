@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T05:35:53.904Z",
+ "updatedAt": "2026-12-25T05:35:59.782Z",
  "sources": {
   "agrosys": {
    "ok": false,
@@ -10,8 +10,8 @@
    ],
    "count": 10,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 3,
-   "lastFailDay": "2026-12-24",
+   "failDays": 4,
+   "lastFailDay": "2026-12-25",
    "failingSince": "2026-12-22"
   },
   "agrotic": {
@@ -23,12 +23,17 @@
    "failDays": 0
   },
   "innovarbo": {
-   "ok": true,
-   "actus": 1,
+   "ok": false,
+   "actus": 0,
    "agenda": 0,
-   "errors": [],
+   "errors": [
+    "actus : 403 sur https://fondation-institut-agro.fr/category/chaire-innovarbo/feed/"
+   ],
    "count": 1,
-   "failDays": 0
+   "problem": "ses actus n'ont pas pu être lues : le site refuse l'accès au robot de lecture",
+   "failDays": 1,
+   "lastFailDay": "2026-12-25",
+   "failingSince": "2026-12-25"
   },
   "unesco": {
    "ok": false,
@@ -40,8 +45,8 @@
    ],
    "count": 19,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 3,
-   "lastFailDay": "2026-12-24",
+   "failDays": 4,
+   "lastFailDay": "2026-12-25",
    "failingSince": "2026-12-22"
   },
   "eacc": {
@@ -53,8 +58,8 @@
    ],
    "count": 7,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 3,
-   "lastFailDay": "2026-12-24",
+   "failDays": 4,
+   "lastFailDay": "2026-12-25",
    "failingSince": "2026-12-22"
   },
   "masnum": {
@@ -74,8 +79,8 @@
    ],
    "count": 11,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 3,
-   "lastFailDay": "2026-12-24",
+   "failDays": 4,
+   "lastFailDay": "2026-12-25",
    "failingSince": "2026-12-22"
   },
   "polevv": {
