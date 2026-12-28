@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:35:59.782Z",
+ "updatedAt": "2026-12-28T05:35:59.746Z",
  "sources": {
   "agrosys": {
    "ok": false,
@@ -10,8 +10,8 @@
    ],
    "count": 10,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 4,
-   "lastFailDay": "2026-12-25",
+   "failDays": 5,
+   "lastFailDay": "2026-12-28",
    "failingSince": "2026-12-22"
   },
   "agrotic": {
@@ -31,8 +31,8 @@
    ],
    "count": 1,
    "problem": "ses actus n'ont pas pu être lues : le site refuse l'accès au robot de lecture",
-   "failDays": 1,
-   "lastFailDay": "2026-12-25",
+   "failDays": 2,
+   "lastFailDay": "2026-12-28",
    "failingSince": "2026-12-25"
   },
   "unesco": {
@@ -45,8 +45,8 @@
    ],
    "count": 19,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 4,
-   "lastFailDay": "2026-12-25",
+   "failDays": 5,
+   "lastFailDay": "2026-12-28",
    "failingSince": "2026-12-22"
   },
   "eacc": {
@@ -58,8 +58,8 @@
    ],
    "count": 7,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 4,
-   "lastFailDay": "2026-12-25",
+   "failDays": 5,
+   "lastFailDay": "2026-12-28",
    "failingSince": "2026-12-22"
   },
   "masnum": {
@@ -79,8 +79,8 @@
    ],
    "count": 11,
    "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 4,
-   "lastFailDay": "2026-12-25",
+   "failDays": 5,
+   "lastFailDay": "2026-12-28",
    "failingSince": "2026-12-22"
   },
   "polevv": {
@@ -88,7 +88,7 @@
    "actus": 4,
    "agenda": 38,
    "errors": [],
-   "count": 17,
+   "count": 16,
    "failDays": 0
   },
   "polead": {
@@ -1225,19 +1225,6 @@
    "summary": "CumaCalc, GPR, GPI, CumaEstime et MyCuma Link : des outils en ligne pour réfléchir les investissements en cuma ! Les fédérations régionales des cuma de l’Ouest et d’Occitanie organisent un webinaire…",
    "id": "tic-webinaire-decouverte-des-outils-numeriques-pour-accompagner-les-invest",
    "source": "agrotic",
-   "firstSeen": "2026-10-31T08:54:49.141Z",
-   "seed": true
-  },
-  {
-   "kind": "agenda",
-   "title": "École d'été FRUIT ADAPT 2026",
-   "url": "https://vigne-vin.institut-agro.fr/fr/agenda#2026-06-22-ecole-d-ete-fruit-adapt-2026",
-   "date": "2026-06-22",
-   "endDate": "2026-06-26",
-   "summary": "L'Institut Agro Montpellier - campus de La Gaillarde - Montpellier - France.",
-   "noImage": true,
-   "id": "pvv-ag-2026-06-22-ecole-d-ete-fruit-adapt-2026",
-   "source": "polevv",
    "firstSeen": "2026-10-31T08:54:49.141Z",
    "seed": true
   },
