@@ -1,8 +1,8 @@
 {
- "digestFor": "2026-12-25",
- "sentAt": "2026-12-25T06:00:02.233Z",
- "subject": "Pôles & Chaires · vendredi 25 décembre · rien de nouveau",
- "windowTo": "2026-12-25T06:00:00.000Z",
+ "digestFor": "2026-12-28",
+ "sentAt": "2026-12-28T06:00:02.169Z",
+ "subject": "Pôles & Chaires · lundi 28 décembre · rien de nouveau",
+ "windowTo": "2026-12-28T06:00:00.000Z",
  "alerts": {
   "unesco": {
    "since": "2026-12-22",
@@ -19,6 +19,10 @@
   "vignevin": {
    "since": "2026-12-22",
    "at": "2026-12-23"
+  },
+  "innovarbo": {
+   "since": "2026-12-25",
+   "at": "2026-12-28"
   }
  }
 }
