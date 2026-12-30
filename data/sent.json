@@ -1,24 +1,24 @@
 {
- "digestFor": "2026-12-29",
- "sentAt": "2026-12-29T06:00:03.053Z",
- "subject": "Pôles & Chaires · mardi 29 décembre · rien de nouveau",
- "windowTo": "2026-12-29T06:00:00.000Z",
+ "digestFor": "2026-12-30",
+ "sentAt": "2026-12-30T06:00:03.568Z",
+ "subject": "Pôles & Chaires · mercredi 30 décembre · rien de nouveau",
+ "windowTo": "2026-12-30T06:00:00.000Z",
  "alerts": {
   "unesco": {
    "since": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-30"
   },
   "agrosys": {
    "since": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-30"
   },
   "eacc": {
    "since": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-30"
   },
   "vignevin": {
    "since": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-30"
   },
   "innovarbo": {
    "since": "2026-12-25",
